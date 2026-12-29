@@ -27,3 +27,6 @@ Free, lightweight PyQGIS plugin to export polygon parcel layers directly from QG
 
 ## License
 GNU General Public License v2.0 or later (`GPL-2.0-or-later`).
+
+---
+**Direct Download (Clean Release):** [v1.0.0 ZIP](https://github.com/EhabElBaZ/survey-cad-kroky-lite/releases/tag/v1.0.0) — Launch offer: use code **`QUANTOMIST20`** for 20% off Pro on Gumroad.
