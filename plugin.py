@@ -9,7 +9,7 @@ from qgis.PyQt.QtWidgets import QAction, QFileDialog, QMessageBox
 
 from .export_core import export_bundle
 
-PRO_URL = "https://ehabelbaz.gumroad.com/l/survey-cad-kroky-pro"
+PRO_URL = "https://thequantomist.gumroad.com/l/survey-cad-kroky-pro"
 
 
 class SurveyCadKrokyLitePlugin:
